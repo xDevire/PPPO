@@ -1,16 +1,9 @@
-"""Лабораторная №4: прототип личных финансов с демонстрацией LSP, ISP, DIP.
-
-Запуск: python main.py
-Только стандартная библиотека Python 3.10+.
-"""
-
 from dataclasses import dataclass
 from decimal import Decimal, InvalidOperation
 from typing import Protocol
 
 
 # ISP: маленькие интерфейсы для разных ролей. Подписывать клиентов
-# на весь набор методов (читать + писать + выводить) не требуется.
 class BalanceReader(Protocol):
     @property
     def balance(self) -> Decimal: ...
