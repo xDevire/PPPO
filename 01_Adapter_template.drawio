@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Adapter — рисунок 7.1">
+    <mxGraphModel grid="0" page="1" pageWidth="1200" pageHeight="800" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="90" width="265" height="126" />
+        </mxCell>
+        <mxCell id="client_0" value="FinanceApp" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="client">
+          <mxGeometry as="geometry" x="0" y="0" width="265" height="42" />
+        </mxCell>
+        <mxCell id="client_1" value="- _source: TransactionSource" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="client">
+          <mxGeometry as="geometry" x="0" y="42" width="265" height="32" />
+        </mxCell>
+        <mxCell id="client_2" value="+ __init__(source)&lt;br&gt;+ run(): None" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="client">
+          <mxGeometry as="geometry" x="0" y="74" width="265" height="52" />
+        </mxCell>
+        <mxCell id="target" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="90" width="285" height="99" />
+        </mxCell>
+        <mxCell id="target_0" value="«interface»&lt;br&gt;TransactionSource" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="target">
+          <mxGeometry as="geometry" x="0" y="0" width="285" height="42" />
+        </mxCell>
+        <mxCell id="target_1" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="target">
+          <mxGeometry as="geometry" x="0" y="42" width="285" height="25" />
+        </mxCell>
+        <mxCell id="target_2" value="+ get_transactions(): list[dict]" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="target">
+          <mxGeometry as="geometry" x="0" y="67" width="285" height="32" />
+        </mxCell>
+        <mxCell id="adapter" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="410" y="360" width="285" height="126" />
+        </mxCell>
+        <mxCell id="adapter_0" value="BankAdapter" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="adapter">
+          <mxGeometry as="geometry" x="0" y="0" width="285" height="42" />
+        </mxCell>
+        <mxCell id="adapter_1" value="- _bank: BankAPI" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="adapter">
+          <mxGeometry as="geometry" x="0" y="42" width="285" height="32" />
+        </mxCell>
+        <mxCell id="adapter_2" value="+ __init__(bank)&lt;br&gt;+ get_transactions(): list[dict]" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="adapter">
+          <mxGeometry as="geometry" x="0" y="74" width="285" height="52" />
+        </mxCell>
+        <mxCell id="bank" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;container=1;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="850" y="360" width="285" height="99" />
+        </mxCell>
+        <mxCell id="bank_0" value="BankAPI" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="bank">
+          <mxGeometry as="geometry" x="0" y="0" width="285" height="42" />
+        </mxCell>
+        <mxCell id="bank_1" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="bank">
+          <mxGeometry as="geometry" x="0" y="42" width="285" height="25" />
+        </mxCell>
+        <mxCell id="bank_2" value="+ fetch_operations(): list[dict]" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;align=left;spacingLeft=8;" vertex="1" parent="bank">
+          <mxGeometry as="geometry" x="0" y="67" width="285" height="32" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.3;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="client" target="target">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.3;dashed=1;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="adapter" target="target">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.3;startArrow=diamond;startFill=0;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="adapter" target="bank">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="note" value="_bank.fetch_operations()&lt;br&gt;Преобразование копеек в рубли" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=14;shape=note;size=15;align=center;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="385" width="265" height="80" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;fontColor=#000000;strokeWidth=1.3;dashed=1;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="note" target="adapter">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
