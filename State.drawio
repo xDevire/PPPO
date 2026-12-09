@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="State" id="0">
+    <mxGraphModel dx="1148" dy="792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="client" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;FinanceApp&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ run(): None&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="170" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="task" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;Task&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ title: str&lt;br&gt;- _state: TaskState&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ __init__(title: str)&lt;br&gt;+ set_state(state: TaskState): None&lt;br&gt;+ get_status(): str&lt;br&gt;+ start(): str&lt;br&gt;+ complete(): str&lt;br&gt;+ reopen(): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="194" width="290" x="270" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="state" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;«abstract»&lt;br&gt;TaskState&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ name: str {readOnly}&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ start(task: Task): str&lt;br&gt;+ complete(task: Task): str&lt;br&gt;+ reopen(task: Task): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="164" width="260" x="680" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="created" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;CreatedState&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ name: str {readOnly}&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ start(task: Task): str&lt;br&gt;+ complete(task: Task): str&lt;br&gt;+ reopen(task: Task): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="250" x="260" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="progress" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;InProgressState&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ name: str {readOnly}&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ start(task: Task): str&lt;br&gt;+ complete(task: Task): str&lt;br&gt;+ reopen(task: Task): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="250" x="570" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="completed" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=13;spacing=7;verticalAlign=top;" value="&lt;div style=&quot;text-align:center;font-weight:bold&quot;&gt;CompletedState&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ name: str {readOnly}&lt;/div&gt;&lt;hr&gt;&lt;div style=&quot;text-align:left&quot;&gt;+ start(task: Task): str&lt;br&gt;+ complete(task: Task): str&lt;br&gt;+ reopen(task: Task): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122" width="250" x="880" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="client" style="strokeColor=#222222;html=1;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.35;" target="task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="task" style="strokeColor=#222222;html=1;startArrow=diamond;startFill=0;endArrow=open;endFill=0;exitX=1;exitY=0.35;entryX=0;entryY=0.5;" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="created" style="strokeColor=#222222;html=1;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="progress" style="strokeColor=#222222;html=1;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="completed" style="strokeColor=#222222;html=1;edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#222222;fontColor=#111111;fontSize=12;" value="self._state.start(self)&lt;br&gt;self._state.complete(self)&lt;br&gt;self._state.reopen(self)" vertex="1">
+          <mxGeometry height="90" width="210" x="30" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="note" style="strokeColor=#222222;html=1;dashed=1;endArrow=none;exitX=1;exitY=0.2;entryX=0;entryY=0.9;" target="task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
