@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="01_Builder" name="01_Builder">
+    <mxGraphModel dx="1397" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="base" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;overflow=fill;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;div style=&quot;font-size: 15px; font-weight: bold; text-align: center; padding: 5px;&quot;&gt;«abstract» ReportBuilder&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ reset()&lt;br&gt;+ build_header(month)&lt;br&gt;+ build_income(income)&lt;br&gt;+ build_expenses(expenses)&lt;br&gt;+ build_balance(balance)&lt;br&gt;+ get_result(): FinancialReport&lt;/div&gt;" vertex="1">
+          <mxGeometry height="245" width="290" x="540" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="short" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;overflow=fill;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;div style=&quot;font-size: 15px; font-weight: bold; text-align: center; padding: 5px;&quot;&gt;ShortReportBuilder&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;- _report: FinancialReport&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ reset()&lt;br&gt;+ build_header(month)&lt;br&gt;+ build_income(income)&lt;br&gt;+ build_expenses(expenses)&lt;br&gt;+ build_balance(balance)&lt;br&gt;+ get_result()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="295" x="150" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="detailed" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;overflow=fill;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;div style=&quot;font-size: 15px; font-weight: bold; text-align: center; padding: 5px;&quot;&gt;DetailedReportBuilder&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;- _report: FinancialReport&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ reset()&lt;br&gt;+ build_header(month)&lt;br&gt;+ build_income(income)&lt;br&gt;+ build_expenses(expenses)&lt;br&gt;+ build_balance(balance)&lt;br&gt;+ get_result()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="295" x="537.5" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="director" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;overflow=fill;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;div style=&quot;font-size: 15px; font-weight: bold; text-align: center; padding: 5px;&quot;&gt;ReportDirector&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;&amp;nbsp;&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ make_monthly_report(builder, month, income, expenses): FinancialReport&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="330" x="965" y="107.5" as="geometry" />
+        </mxCell>
+        <mxCell id="product" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=4;overflow=fill;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;div style=&quot;font-size: 15px; font-weight: bold; text-align: center; padding: 5px;&quot;&gt;FinancialReport&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ sections: list[str]&lt;/div&gt;&lt;hr style=&quot;border:0;border-top:1px solid #999&quot;&gt;&lt;div style=&quot;font-size:12px;padding:8px;line-height:1.55&quot;&gt;+ add_section(text)&lt;br&gt;+ render(): str&lt;/div&gt;" vertex="1">
+          <mxGeometry height="190" width="280" x="990" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="1" source="short" style="endArrow=block;endFill=0;endSize=18;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="base" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="detailed" style="endArrow=block;endFill=0;endSize=18;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="base" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="director" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="base" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="short" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="product" value="builds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="detailed" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="product" value="builds">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="director" style="endArrow=open;endFill=0;dashed=1;html=1;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;rounded=0;fontColor=#ffffff;fontSize=12;labelBackgroundColor=#161616;" target="product" value="returns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
